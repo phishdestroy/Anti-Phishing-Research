@@ -10,10 +10,9 @@ A professional security research tool designed for testing anti-phishing measure
 - **URL Input**: Simple field for entering the URL where the POST request will be sent.
 - **Payload Input**: Text field for entering raw POST request data.
 - **Copy from Browser**: Option to copy POST payloads from browser developer tools (F12 > Network > POST > Payload).
-- **Automatic Variable Detection**: The program automatically detects placeholders like `{access_key}`, `{word01}`, and replaces them with random values.
 
 ### 🔄 Payload Processing
-- **Automatic Variable Detection**: The system automatically finds placeholders like `{access_key=rand22}` and replaces them with random values.
+- **Automatic Variable Detection**: The system automatically finds placeholders like `{access_key}`, `{word01}`, or `{access_key=rand22}` and replaces them with random values.
 - **Random BIP39 Words**: For fields requiring random phrases, the tool generates valid BIP39 words.
 - **Dynamic Variable Generation**: Supports variables like `access_key={rand_string}` or `word01={bip39_word}`.
 
@@ -25,7 +24,7 @@ A professional security research tool designed for testing anti-phishing measure
 
 ### 🔒 Proxy and User-Agent Handling
 - **User-Agent Rotation**: The tool randomly changes user-agent strings to avoid detection.
-- **Proxy Support**: Integration of proxy use for request anonymization.
+- **Proxy Support**: Routes requests through proxies for anonymization.
 
 ### 📈 Output Information
 - **Formatted Payload**: Displays the processed payload with random values.
@@ -119,7 +118,7 @@ Check the results in the log panel:
 - **Framework**: Express.js with TypeScript
 - **WebSocket**: For real-time log streaming
 - **Storage**: In-memory storage by default. Drizzle schema tooling is included for development.
-- **Architecture**: Service-oriented architecture
+- **Architecture**: service-oriented
 
 ### Key Services
 - **PayloadProcessor**: Handles variable detection and payload generation.
@@ -196,7 +195,7 @@ email={email}&password={password}&recovery_phrase={bip39_phrase}
 ## 📞 Support
 
 ### Logs and Debugging
-- All logs are saved in the interface
+- All logs are displayed in the interface
 - Export logs to a text file
 - WebSocket for real-time logs
 
@@ -205,6 +204,8 @@ email={email}&password={password}&recovery_phrase={bip39_phrase}
 - Some sites block automated requests
 
 ## 📝 License
+
+MIT License — see [LICENSE](LICENSE).
 
 This tool is provided "as is" exclusively for educational and research purposes in cybersecurity.
 
